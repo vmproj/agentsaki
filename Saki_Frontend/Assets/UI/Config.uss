@@ -1,0 +1,15 @@
+.unity-text-element {
+    -unity-font: url("project://database/Assets/Fonts/NotoSansJP-Regular.ttf?fileID=12800000&guid=7a33bf61388f1ad4f823a150a35f1df4&type=3#NotoSansJP-Regular");
+    -unity-font-definition: url("/Assets/Fonts/NotoSansJP-Regular SDF_legacy.asset");
+    font-size: 20px;
+}
+
+.emotionToMotionElement {
+    flex-direction: row;
+    flex-grow: 0;
+}
+
+.emotionDropdown {
+    flex-grow: 1;
+    
+}

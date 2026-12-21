@@ -1,0 +1,41 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "saki.moc3",
+		"Textures": [
+			"saki.4096/texture_00.png"
+		],
+		"Physics": "saki.physics3.json",
+		"Motions": {
+			"Idle": [
+			  {"File":"motions/default.motion3.json" ,"FadeInTime":2, "FadeOutTime":2},
+				{"File":"motions/P2.motion3.json" ,"FadeInTime":2, "FadeOutTime":2},
+				{"File":"motions/P3.motion3.json" ,"FadeInTime":2, "FadeOutTime":2},
+			  {"File":"motions/P4.motion3.json" ,"FadeInTime":2, "FadeOutTime":2},
+			  {"File":"motions/P5.motion3.json" ,"FadeInTime":2, "FadeOutTime":2},
+			  {"File":"motions/P6.motion3.json" ,"FadeInTime":2, "FadeOutTime":2},
+			  {"File":"motions/P7.motion3.json" ,"FadeInTime":2, "FadeOutTime":2},
+			  {"File":"motions/P8.motion3.json" ,"FadeInTime":2, "FadeOutTime":2},
+			  {"File":"motions/P9.motion3.json" ,"FadeInTime":2, "FadeOutTime":2},
+			  {"File":"motions/P10.motion3.json" ,"FadeInTime":2, "FadeOutTime":2}
+			]
+		}
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": [
+				"ParamEyeLOpen",
+				"ParamEyeROpen"
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": [
+				"ParamMouthOpenY"
+			]
+		}
+	]
+}

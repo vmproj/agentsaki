@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 403ae2dd693bb1d4b924f6b8d206b053, type: 3}
+  m_Name: saki.fadeMotionList
+  m_EditorClassIdentifier: 
+  MotionInstanceIds: 7cd3ffff46d3ffff1ed3ffff32bcffff0abcffffe2bbffffbabbffff92bbffff6abbffff42bbffffd2edffff
+  CubismFadeMotionObjects:
+  - {fileID: 11400000, guid: 9c814d75ad68413428c7366270d25597, type: 2}
+  - {fileID: 11400000, guid: 2ffa756bc07c4f8449b95918e49cf543, type: 2}
+  - {fileID: 11400000, guid: 255add4a3dbe63c4182a7ffec8ddd2b6, type: 2}
+  - {fileID: 11400000, guid: d32cdb0b94f23274898da8dac03f1e2b, type: 2}
+  - {fileID: 11400000, guid: 21d0ab0d2a96c2845a93075551e27ff5, type: 2}
+  - {fileID: 11400000, guid: 728f2a64c8515a04f96dcfbd58f32fa6, type: 2}
+  - {fileID: 11400000, guid: dde06f0e3eb6b5c4ab60110cfd690d9a, type: 2}
+  - {fileID: 11400000, guid: 4323f05f09cac4142ac3c34a8cdf0c1b, type: 2}
+  - {fileID: 11400000, guid: 6aa26a16b62c7a1458df989b7eb7a597, type: 2}
+  - {fileID: 11400000, guid: b5e71136ed28cc74ab02d54f083842b9, type: 2}
+  - {fileID: 11400000, guid: d02f61784ec715043a49e6eff09a2ac1, type: 2}

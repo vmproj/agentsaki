@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+openai
+pytest
+python-dotenv
+python-multipart
+numpy==1.26.4
+style-bert-vits2
+torch[cpu]
+torchvision
+torchaudio

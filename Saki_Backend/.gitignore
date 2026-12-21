@@ -1,0 +1,21 @@
+# Environment variables
+.env
+.env.*
+
+# Python
+.mypy_cache/
+__pycache__/
+*.pyc
+
+# Audio and models
+app/audio/
+app/whisper_models/
+app/model_assets/
+
+# Logs
+app/log/
+
+# IDE
+.vscode/
+
+

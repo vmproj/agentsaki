@@ -1,0 +1,36 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Config.uss?fileID=7433441132597879392&amp;guid=50b55e895c0e0a341a25a7c734c54f85&amp;type=3#Config" />
+    <ui:ScrollView name="rootElement" mouse-wheel-scroll-size="180">
+        <ui:Button text="←戻る" parse-escape-sequences="true" display-tooltip-when-elided="true" name="returnToConversation" style="flex-shrink: 0; flex-grow: 0; align-items: flex-start; align-self: flex-start;" />
+        <ui:VisualElement name="mic" style="flex-grow: 0;">
+            <ui:Label tabindex="-1" text="マイク入力" parse-escape-sequences="true" display-tooltip-when-elided="true" name="micLabel" style="-unity-font: url(&quot;project://database/Assets/Fonts/NotoSansJP-Regular.ttf?fileID=12800000&amp;guid=7a33bf61388f1ad4f823a150a35f1df4&amp;type=3#NotoSansJP-Regular&quot;);" />
+            <ui:DropdownField label="入力デバイスの選択" index="-1" choices="System.Collections.Generic.List`1[System.String]" name="selectInputDevice" />
+            <ui:RadioButtonGroup label="マイク入力方式の選択" value="0" choices="ボタンを押している間だけ入力, VADで自動検知" name="selectInputSystem" style="-unity-font: url(&quot;project://database/Assets/Fonts/NotoSansJP-Regular.ttf?fileID=12800000&amp;guid=7a33bf61388f1ad4f823a150a35f1df4&amp;type=3#NotoSansJP-Regular&quot;);" />
+            <ui:VisualElement name="noiseMeasure" style="flex-grow: 0; flex-direction: row; align-self: auto; align-items: flex-start;">
+                <ui:Label tabindex="-1" text="(VAD用)環境ノイズ測定" parse-escape-sequences="true" display-tooltip-when-elided="true" style="-unity-text-align: middle-left;" />
+                <ui:VisualElement name="noiseMeasureSection" style="flex-grow: 1; flex-direction: column;">
+                    <ui:Label tabindex="-1" text="測定開始してからの音量の最小値と最大値を算出し、それらの平均値をしきい値とします&#10;何も話さない時間とマイクに話しかける時間があるようにしてください" parse-escape-sequences="true" display-tooltip-when-elided="true" name="description" />
+                    <ui:VisualElement name="autoMeasure" style="flex-grow: 1; flex-direction: row;">
+                        <ui:Button text="測定開始" parse-escape-sequences="true" display-tooltip-when-elided="true" name="measureStart" />
+                        <ui:ProgressBar value="0" title="「測定開始」ボタンを押して開始します (10s)" name="measureProgress" style="flex-grow: 5;" />
+                    </ui:VisualElement>
+                    <ui:DoubleField label="しきい値" value="42.2" name="thresholdField" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="VadParameters" style="flex-grow: 1;">
+                <ui:DoubleField label="チャージ比率" value="2" name="chargeRate" />
+                <ui:DoubleField label="最大チャージ時間" value="2" name="maxCharge" />
+                <ui:DoubleField label="最小積算時間" value="0.3" name="minCumTime" />
+                <ui:DoubleField label="最大積載時間" value="10" name="maxCumTime" />
+                <ui:Toggle label="エージェントが発話中はVADをブロックする" name="blockVadDuringSpeaking" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="otherSettings" style="flex-grow: 1;">
+            <ui:Label tabindex="-1" text="その他設定" parse-escape-sequences="true" display-tooltip-when-elided="true" />
+            <ui:TextField picking-mode="Ignore" label="バックエンドURL" value="http://localhost:8000" name="selectBackend" />
+            <ui:SliderInt label="マルチターンの履歴保持数" high-value="100" name="multiTurnHistory" show-input-field="true" />
+            <ui:Toggle label="ターン数を表示する" name="showTurns" />
+            <ui:DoubleField label="表情の遷移時間" value="2" name="emotionTransitionTime" />
+        </ui:VisualElement>
+    </ui:ScrollView>
+</ui:UXML>

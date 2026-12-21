@@ -1,0 +1,23 @@
+FROM python:3.11.9-slim-bookworm
+# Used the lightest possible Python image for which type definitions are available
+# Avoided “alpine” due to possible negative impact on Python performance
+
+RUN apt update && \
+    apt install -y --no-install-recommends \
+    git \
+    && apt clean \
+    && rm -rf /var/lib/apt/lists/*
+
+ARG USER_NAME=usr
+RUN useradd -m ${USER_NAME} --create-home
+USER ${USER_NAME}
+
+WORKDIR /opt/app/
+
+COPY ./app/requirements.cpu.txt /opt/app/
+
+RUN pip install --no-cache-dir -r requirements.cpu.txt --extra-index-url https://download.pytorch.org/whl/cpu
+
+# Add the local user's .local/bin to the PATH
+# For "uvicorn" to be available
+ENV PATH="/home/${USER_NAME}/.local/bin:${PATH}"

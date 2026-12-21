@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ホームページ</title>
+</head>
+<body>
+    <h1>Upload Audio File</h1>
+    <form id="upload-form" action="/audio/" method="post" enctype="multipart/form-data">
+        <input type="file" name="user_audio_file" accept="audio/*">
+        <input type="submit" value="Upload">
+    </form>
+    <audio id="user-audio-player" controls style="display:none;"></audio>
+    <p id="transcription" controls style="display:none;"></p>
+    <audio id="system-audio-player" controls style="display:none;"></audio>
+    <p id="response" controls style="display:none;"></p>
+    <script>
+        document.getElementById('upload-form').onsubmit = async function(event) {
+            event.preventDefault();
+
+            // Upload Audio and Receive Transcription & Audio URL
+            const formData = new FormData(this);
+            const response = await fetch('/audio', {
+                method: 'POST',
+                body: formData
+            });
+            const result = await response.json();
+
+            // Play user audio (user's voice, automatically)
+            const userAudioPlayer = document.getElementById('user-audio-player');
+            userAudioPlayer.src = result.user_audio_url;
+            userAudioPlayer.style.display = 'block';
+            // userAudioPlayer.play();
+
+            // Show transcription
+            const transcription = document.getElementById('transcription');
+            transcription.textContent = '（ユーザ入力）' + result.transcription
+            transcription.style.display = 'block';
+            
+            // Play system audio (system's voice, automatically)
+            const systemAudioPlayer = document.getElementById('system-audio-player');
+            systemAudioPlayer.src = result.system_audio_url;
+            systemAudioPlayer.style.display = 'block';
+            systemAudioPlayer.play();
+
+            // Show system response
+            const systemResponse = document.getElementById('response');
+            systemResponse.textContent = '（システム応答）' + result.system_response + ' (' + result.emotion + ', ' + result.response_time + ' sec)';
+            systemResponse.style.display = 'block';
+        };
+    </script>
+</body>
+</html>

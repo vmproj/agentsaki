@@ -1,0 +1,8 @@
+{
+  "emotionToStyle": {
+    "neutral": "yomiage",
+    "angry": "ikari",
+    "happy": "tanoshii",
+    "sad": "hitan"
+  }
+}

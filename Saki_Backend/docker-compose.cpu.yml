@@ -1,0 +1,19 @@
+services:
+  saki-dialogue-api-cpu:
+    container_name: saki-dialogue-api-cpu
+    hostname: saki-dialogue-api-cpu
+    build: 
+      context: .
+      dockerfile: Dockerfile.cpu
+    tty: true  # Always activate the terminal to avoid the container from stopping
+    working_dir: /opt/app
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - type: bind
+        source: "./app"
+        target: "/opt/app/"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}  # Should be set in the .env file
+      - PORT=8000
+    command: ["uvicorn", "main:app", "--reload", "--host", "0.0.0.0", "--port", "8000"]

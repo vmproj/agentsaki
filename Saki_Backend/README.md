@@ -98,13 +98,11 @@ Style-Bert-VITS2 WebUI (`App.bat`) and the standard
 [Style-Bert-VITS2 2.0 JP-Extra base weights](https://huggingface.co/litagin/Style-Bert-VITS2-2.0-base-JP-Extra),
 which are distributed under AGPL-3.0.
 
-Public distribution of `Saki-all20` is planned under AGPL-3.0, pending
-confirmation of the speaker's permission to distribute the trained model
-and fulfillment of the applicable license requirements. See the
+The [Saki-all20 release](https://github.com/vmproj/agentsaki/releases/tag/tts-model-v1) provides the trained model files and the AGPL-3.0 license text. See the
 [Third-Party Notices](../README.md#third-party-notices) for the inference
 library's license.
 
-If you have an authorized copy of the model files, place them under
+Download the three model files from the release and place them under
 `app/model_assets/Saki-all20/` before starting the backend.
 
 ```text

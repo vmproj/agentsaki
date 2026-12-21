@@ -12,7 +12,7 @@ All Unity package dependencies are automatically installed when you open the Uni
 
 ## License and Third-Party Components
 
-The original frontend source code is licensed under the [MIT License](../README.md#license). See the [Third-Party Notices](../README.md#third-party-notices) for bundled assets and external dependencies.
+The original frontend source code is licensed under the [MIT License](LICENSE). See the [Third-Party Notices](../README.md#third-party-notices) for bundled assets and external dependencies.
 
 Install the Live2D Cubism SDK separately. Its components, including Cubism Core and the official sample models, are governed by Live2D's license terms.
 

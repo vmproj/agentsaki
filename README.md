@@ -61,40 +61,15 @@ Once the application starts, you can begin interacting with AgentSaki.
 
 ## License
 
-The original source code developed for AgentSaki is licensed under the
-[MIT License](https://opensource.org/license/mit). Third-party software,
-fonts, and assets are subject to their respective license terms.
-The source code license excludes the avatar, artwork, recordings, and
-trained voice model.
+The independently developed frontend source code is licensed under the
+[MIT License](Saki_Frontend/LICENSE). The backend source code is licensed
+under the [GNU Affero General Public License v3.0](Saki_Backend/LICENSE)
+(AGPL-3.0).
 
-<details>
-<summary>MIT License text</summary>
-
-```text
-MIT License
-
-Copyright (c) 2026 AgentSaki contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
-</details>
+The Saki-all20 voice model is distributed separately under AGPL-3.0.
+Third-party software, fonts, and assets remain subject to their respective
+license terms. These source code licenses do not grant rights to the avatar,
+artwork, recordings, or other separately licensed assets.
 
 ## Third-Party Notices
 

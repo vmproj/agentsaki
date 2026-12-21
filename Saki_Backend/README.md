@@ -1,5 +1,11 @@
 # AgentSaki Backend
 
+## License
+
+The backend source code is licensed under [AGPL-3.0](LICENSE).
+Third-party components and models remain subject to their respective licenses.
+The source code is available in this repository.
+
 ## Requirements
 
 - Docker (>= 20.10.21)
@@ -57,8 +63,7 @@ The current backend uses `gemini-3.5-flash-lite` by default and explicitly sets
 If you override `GEMINI_MODEL_NAME`, select a model that accepts this setting.
 
 The initial repository revision left `thinking_level` unset. Google documents
-`MINIMAL` as the default for Gemini 3.5 Flash-Lite. The exact request
-configuration used during the experiments remains unverified.
+`MINIMAL` as the default for Gemini 3.5 Flash-Lite. The experiments explicitly used `thinking_level="minimal"`, as confirmed by the developer.
 [Gemini 3.5 Flash-Lite documentation](https://docs.cloud.google.com/gemini/platform/models/guides/gemini-3-5-flash-lite)
 
 ### 3. Launch Container

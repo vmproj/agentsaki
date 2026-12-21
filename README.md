@@ -89,10 +89,10 @@ artwork, recordings, or other separately licensed assets.
   The upstream Python package is licensed under AGPL-3.0 and includes a user
   dictionary module under LGPL-3.0.
   [Upstream license information](https://github.com/litagin02/Style-Bert-VITS2#license)
-- **Voice models** are subject to their own terms. See the
-  [Backend README](Saki_Backend/README.md#agentsaki-voice-model) for the
-  redistribution status of the model used in the experiments and the license
-  of the fallback model.
+- **Voice models** are subject to their own terms.
+  The Saki-all20 model is distributed under AGPL-3.0.
+  See the [Backend README](Saki_Backend/README.md#agentsaki-voice-model)
+  for model availability and the license of the fallback model.
 
 <details>
 <summary>Noto Sans JP copyright and SIL Open Font License 1.1</summary>

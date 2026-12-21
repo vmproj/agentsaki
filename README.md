@@ -62,14 +62,17 @@ Once the application starts, you can begin interacting with AgentSaki.
 ## License
 
 The independently developed frontend source code is licensed under the
-[MIT License](Saki_Frontend/LICENSE). The backend source code is licensed
-under the [GNU Affero General Public License v3.0](Saki_Backend/LICENSE)
+[MIT License](Saki_Frontend/LICENSE). The independently developed backend
+source code is licensed under the [GNU Affero General Public License v3.0](Saki_Backend/LICENSE)
 (AGPL-3.0).
 
 The Saki-all20 voice model is distributed separately under AGPL-3.0.
 Third-party software, fonts, and assets remain subject to their respective
-license terms. These source code licenses do not grant rights to the avatar,
-artwork, recordings, or other separately licensed assets.
+license terms and are not relicensed under MIT or AGPL-3.0 merely by being
+included in this repository. The source code licenses do not grant rights to
+the avatar, artwork (including backgrounds and screenshots), or recordings
+included in this repository. No license to those assets is implied by
+the source code licenses.
 
 ## Third-Party Notices
 
@@ -78,8 +81,10 @@ artwork, recordings, or other separately licensed assets.
   [Upstream notice](https://github.com/google/fonts/blob/main/ofl/notosansjp/OFL.txt)
 - **Liberation Sans** and its TextMesh Pro font assets are covered by the SIL
   Open Font License 1.1. [Bundled copyright notice and license](Saki_Frontend/Assets/TextMesh%20Pro/Fonts/LiberationSans%20-%20OFL.txt)
-- **TextMesh Pro** resources follow Unity's package terms. The bundled
-  **EmojiOne** sprite artwork has a separate attribution notice.
+- **TextMesh Pro** (version 3.0.6) resources are subject to the Unity
+  Companion License for Unity-dependent projects. The bundled fonts and
+  **EmojiOne** sprite artwork remain subject to their separate terms.
+  [Copyright notice and Unity Companion License](Saki_Frontend/ThirdPartyLicenses/TextMeshPro-LICENSE.txt),
   [TextMesh Pro package license](https://docs.unity3d.com/Packages/com.unity.textmeshpro@3.0/license/LICENSE.html),
   [bundled EmojiOne attribution](Saki_Frontend/Assets/TextMesh%20Pro/Sprites/EmojiOne%20Attribution.txt)
 - **Live2D Cubism SDK**, including Cubism Core and the official sample models,
@@ -89,6 +94,20 @@ artwork, recordings, or other separately licensed assets.
   The upstream Python package is licensed under AGPL-3.0 and includes a user
   dictionary module under LGPL-3.0.
   [Upstream license information](https://github.com/litagin02/Style-Bert-VITS2#license)
+- **SenseVoiceSmall** (`FunAudioLLM/SenseVoiceSmall`) is used for automatic
+  speech recognition and is downloaded separately from Hugging Face.
+  The model is provided by FunAudioLLM and is subject to the
+  FunASR Model Open Source License Agreement (Alibaba Group).
+  The FunASR software itself is licensed under the MIT License.
+  [Model](https://huggingface.co/FunAudioLLM/SenseVoiceSmall) |
+  [Model license](https://github.com/modelscope/FunASR/blob/main/MODEL_LICENSE) |
+  [FunASR software license](https://github.com/modelscope/FunASR/blob/main/LICENSE)
+- **Japanese DeBERTa v2** (`ku-nlp/deberta-v2-large-japanese-char-wwm`)
+  is downloaded separately for Japanese speech synthesis. It is provided by
+  the Language Media Processing Laboratory at Kyoto University and is
+  licensed under CC BY-SA 4.0.
+  [Model](https://huggingface.co/ku-nlp/deberta-v2-large-japanese-char-wwm) |
+  [License](https://creativecommons.org/licenses/by-sa/4.0/)
 - **Voice models** are subject to their own terms.
   The Saki-all20 model is distributed under AGPL-3.0.
   See the [Backend README](Saki_Backend/README.md#agentsaki-voice-model)

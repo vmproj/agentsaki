@@ -2,9 +2,19 @@
 
 ## License
 
-The backend source code is licensed under [AGPL-3.0](LICENSE).
-Third-party components and models remain subject to their respective licenses.
-The source code is available in this repository.
+The independently developed backend source code is licensed under
+[AGPL-3.0](LICENSE). Third-party components and models remain subject to
+their respective licenses. The source code, dependency specifications,
+and container build/run files for the AgentSaki backend are available
+in [this directory](./).
+
+The GPU speech recognition pipeline uses [SenseVoiceSmall](https://huggingface.co/FunAudioLLM/SenseVoiceSmall)
+under the [FunASR model license](https://github.com/modelscope/FunASR/blob/main/MODEL_LICENSE).
+Japanese speech synthesis uses [Japanese DeBERTa v2](https://huggingface.co/ku-nlp/deberta-v2-large-japanese-char-wwm)
+under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+These models are obtained separately and are not relicensed under AGPL-3.0.
+See the [Third-Party Notices](../README.md#third-party-notices) for attribution
+and the applicable licenses.
 
 ## Requirements
 
@@ -101,11 +111,15 @@ for speech synthesis. The experiments used `Saki-all20`, a voice model
 fine-tuned on recordings made for this project. Training used the
 Style-Bert-VITS2 WebUI (`App.bat`) and the standard
 [Style-Bert-VITS2 2.0 JP-Extra base weights](https://huggingface.co/litagin/Style-Bert-VITS2-2.0-base-JP-Extra),
-which are distributed under AGPL-3.0.
+which are distributed under AGPL-3.0 and were adapted from the
+[Bert-VITS2 Japanese-Extra checkpoint](https://huggingface.co/Stardust-minus/Bert-VITS2-Japanese-Extra).
+Fine-tuning was performed in September 2024.
 
 The [Saki-all20 release](https://github.com/vmproj/agentsaki/releases/tag/tts-model-v1) provides the trained model files and the AGPL-3.0 license text. See the
 [Third-Party Notices](../README.md#third-party-notices) for the inference
-library's license.
+library's license. The upstream training and inference source code is
+available in the [Style-Bert-VITS2 repository](https://github.com/litagin02/Style-Bert-VITS2).
+The release includes the model configuration and style vectors.
 
 Download the three model files from the release and place them under
 `app/model_assets/Saki-all20/` before starting the backend.

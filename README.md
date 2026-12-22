@@ -57,6 +57,8 @@ Make sure that the backend server is running before proceeding to the next step.
 
 Launch `SakiDialogue.exe` after building the frontend according to the instructions in the [Frontend README](./Saki_Frontend/README.md).
 
+**Important:** The frontend does not automatically reconnect if it is launched before the backend is running. If this happens, start the backend, wait until it is ready, and then close and relaunch the frontend.
+
 Once the application starts, you can begin interacting with AgentSaki.
 
 ## License
